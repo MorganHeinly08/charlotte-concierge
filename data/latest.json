@@ -1,488 +1,7 @@
 {
-  "updated_at": "2026-11-24T02:03:28.821Z",
-  "count": 49,
+  "updated_at": "2026-12-01T05:36:56.523Z",
+  "count": 50,
   "events": [
-    {
-      "id": "16a5d2d856292595c61e889de0f1f8063e1bb4d9",
-      "title": "Noodah05",
-      "description": "The Underground Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 7:00pm Show: 8:00pm Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-28T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Underground",
-        "address": "820 Hamilton St",
-        "neighborhood": "",
-        "lat": 35.240299,
-        "lng": -80.845314
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/noodah05-charlotte-north-carolina-11-27-2026/event/2D00655DC447D941",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 85
-    },
-    {
-      "id": "b557ee360238316c615058b2bbbb036f698c621f",
-      "title": "Pouya: The Foreverglades Tour",
-      "description": "The Fillmore Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 7:00PM Show: 8:00PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-28T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/9fd/12d38709-d7b1-4f7b-9a55-a583f16c99fd_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/pouya-the-foreverglades-tour-charlotte-north-carolina-11-27-2026/event/2D0064C8B25E463B",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 85
-    },
-    {
-      "id": "e4a6218219c1fc1a9ec2902a30abcd1e453f56cd",
-      "title": "DragonForce: Inhuman Rampage 20th Anniversary",
-      "description": "The Fillmore Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 6:30PM Show: 7:30PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-25T00:30:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/b68/e0fc74ad-fecb-4e22-aca7-5656f4882b68_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/dragonforce-inhuman-rampage-20th-anniversary-charlotte-north-carolina-11-24-2026/event/2D0064B4BEEDC712",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 80
-    },
-    {
-      "id": "22bcd14b4722630e733520250c6dc9bf69394534",
-      "title": "WAGE WAR - EMERGENCY BROADCAST TOUR",
-      "description": "The Fillmore Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 5:30PM Show: 6:30PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-25T23:30:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/aed/de37ef4a-4453-46e4-b756-ea7ffcdfbaed_SOURCE",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/wage-war-emergency-broadcast-tour-charlotte-north-carolina-11-25-2026/event/2D0064C3FCEFF392",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 80
-    },
-    {
-      "id": "e2498d49fb69d24576963ac2f0e9e4b082698572",
-      "title": "Deante' Hitchcock",
-      "description": "Age Policy: 18+ Valid ID required for entry into venue / Under 18 permitted with parent (Accepted forms of ID: State Issued ID or Driver's License, Military ID, Passport.)",
-      "start_datetime": "2026-11-26T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Neighborhood Theatre Tap Room",
-        "address": "511 E 36th St, Charlotte",
-        "neighborhood": "",
-        "lat": 35.24749614,
-        "lng": -80.80389971
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/951/63bea9b1-e0a5-4335-92fe-2c5d2ef51951_TABLET_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/deante-hitchcock-charlotte-north-carolina-11-25-2026/event/2D006524C21B6F4D",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 80
-    },
-    {
-      "id": "0d61d11eac1819827af68aa1dabbac51e6c43d94",
-      "title": "Pi'erre Bourne",
-      "description": "The Underground Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 7:00pm Show: 8:00pm Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-26T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Underground",
-        "address": "820 Hamilton St",
-        "neighborhood": "",
-        "lat": 35.240299,
-        "lng": -80.845314
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/a36/3baf434e-8377-4fef-b183-392ed032fa36_1738361_RETINA_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/pierre-bourne-charlotte-north-carolina-11-25-2026/event/2D00654D920CB5A4",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 80
-    },
-    {
-      "id": "c6756f7bc4dba53f3c86b0c5f293b8d75546d654",
-      "title": "Syd: Beard Tour",
-      "description": "The Fillmore Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 7:00PM Show: 8:00PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-29T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/ac1/e85e5dcb-7c13-403a-90a8-a32cfff1cac1_TABLET_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/syd-beard-tour-charlotte-north-carolina-11-28-2026/event/2D00652E98839EAC",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "be00fa42d6cd31fb97dbb0f76042c3eaafae7b33",
-      "title": "Hurricane Wisdom",
-      "description": "The Underground Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 7:00pm Show: 8:00pm Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-29T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Underground",
-        "address": "820 Hamilton St",
-        "neighborhood": "",
-        "lat": 35.240299,
-        "lng": -80.845314
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/1ff/34a2c269-9810-4091-8de1-51391d3ae1ff_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/hurricane-wisdom-charlotte-north-carolina-11-28-2026/event/2D00650B96E28448",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "463ac58a8fa416062bfa661ab1fc088b850043dc",
-      "title": "Syd - Early Entry VIP Upgrade",
-      "description": "Syd - Early Entry VIP Upgrade at The Fillmore Charlotte",
-      "start_datetime": "2026-11-29T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/ac1/e85e5dcb-7c13-403a-90a8-a32cfff1cac1_TABLET_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.vipnation.com/tour_date/syd-charlotte-nc-11-28-2026",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "06c68bd468c50b1b98f1901a48330b635c2467f0",
-      "title": "Duke Ellington's Nutcracker Suite",
-      "description": "A new Charlotte holiday tradition begins. This holiday season, experience Duke Ellingtons groundbreaking reimagining of The Nutcracker Suite performed live at the historic Carolina Theatre. Blending the timeless melodies of Tchaikovsky with the unmistakable brilliance, swing, and sophistication of American jazz, Ellingtons celebrated suite comes to life through a powerhouse jazz orchestra led by The Blackhawk Quintet. TiMar Entertainment proudly presents the beginning of what we hope will become one of Charlottes signature holiday traditions. The evening will feature acclaimed vocalist Dawn Anthony alongside an exceptional ensemble of Charlotte musicians, including Braxton Bateman, Harvey Cummings, Phillip Howe, Tim Scott, Jr. and Tyrone Jefferson, plus additional special guests. Together, they bring generations of Charlotte jazz, soul, and musical excellence to the stage for a one night only celebration of Duke Ellingtons enduring legacy.",
-      "start_datetime": "2026-11-29T01:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Carolina",
-        "address": "230 N Tryon",
-        "neighborhood": "",
-        "lat": 35.22852197,
-        "lng": -80.84064436
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/e/8d9/f61efe80-358d-4b49-b6ef-96ec4e69e8d9_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/duke-ellingtons-nutcracker-suite-charlotte-north-carolina-11-28-2026/event/2D0065359142620B",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "b8ac06d397b99a9611d029576dd2fbec251cdc9b",
-      "title": "Christmas Together with Amy Grant | Official Ticket + Hotel Packages",
-      "description": "Christmas Together with Amy Grant | Official Ticket + Hotel Packages at Bojangles Coliseum",
-      "start_datetime": "2026-11-30T00:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Bojangles Coliseum",
-        "address": "2700 E Independence Boulevard",
-        "neighborhood": "East Charlotte",
-        "lat": 35.2050931,
-        "lng": -80.7953024
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/ba7/52660ead-ab4e-4bfe-850f-43e736357ba7_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://travel.ticketmaster.com/en-US/package-forward/92446466?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_AmyGrant1129",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "e594479b78228e16f367e5bf53e5e2890eba87b8",
-      "title": "Hunxho",
-      "description": "The Fillmore Is A General Admission Standing Room Only Venue Unless Otherwise Noted. All Ages Welcome Doors: 6:00PM Show: 7:00PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
-      "start_datetime": "2026-11-30T00:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "The Fillmore Charlotte",
-        "address": "820 Hamilton Street",
-        "neighborhood": "",
-        "lat": 35.239095,
-        "lng": -80.845519
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/970/76b9d21a-ce0e-48ba-9aa1-a8225049c970_RETINA_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/hunxho-charlotte-north-carolina-11-29-2026/event/2D006536DB4238F4",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
-    {
-      "id": "4794c071241d610068246d2b19da5a608ad571d6",
-      "title": "Christmas Together with Amy Grant, Michael W. Smith, and CeCe Winans",
-      "description": "Doors 6:00pm. Show 7:00pm. This Christmas season, three of music's most beloved voices - Amy Grant, CeCe Winans, and Michael W. Smith - come together for a one-of-a-kind evening of holiday music and celebration. Blending timeless Christmas classics with career-defining hits and moments of heartfelt worship, this special tour captures the warmth, joy, and spirit of the season. With decades of iconic songs and a shared legacy of faith, these three artists create an unforgettable night filled with nostalgia, joy, and powerful performances. Whether you're starting a new tradition or continuing a cherished one, this is a Christmas concert experience designed to bring people together and celebrate the hope, peace, and wonder of the season.",
-      "start_datetime": "2026-11-30T00:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Bojangles Coliseum",
-        "address": "2700 E Independence Boulevard",
-        "neighborhood": "East Charlotte",
-        "lat": 35.2050931,
-        "lng": -80.7953024
-      },
-      "category": [
-        "concert",
-        "nightlife"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/e/75e/75ae6c2f-af45-4d90-9fa7-9e4380c5675e_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/christmas-together-with-amy-grant-michael-charlotte-north-carolina-11-29-2026/event/2D006495B184EA48",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "music"
-      ],
-      "_rank_score": 75
-    },
     {
       "id": "cc5ff273ea6bc356d31d7d3a9862334730e6b5c8",
       "title": "Silvestre Dangond - El Baile de Todos",
@@ -510,7 +29,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
       "confidence": 1,
@@ -518,7 +37,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 75
+      "_rank_score": 90
     },
     {
       "id": "591e04adf8fe2a90667f3324da82a5a47200d90f",
@@ -547,7 +66,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/montell-fish-the-nest-tour-charlotte-north-carolina-12-03-2026/event/2D00650A9EF795ED",
       "confidence": 1,
@@ -555,7 +74,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 75
+      "_rank_score": 90
     },
     {
       "id": "a3c70d8e436d9197f59a4b4a3792f2b0585bc312",
@@ -584,7 +103,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/eddie-and-the-getaway-the-over-charlotte-north-carolina-12-03-2026/event/2D0064DEC195ACAB",
       "confidence": 1,
@@ -592,226 +111,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 75
-    },
-    {
-      "id": "132e4b3c0e32195137855490fc0645d9a6184a27",
-      "title": "Charlotte Checkers vs. Hershey Bears",
-      "description": "BAG POLICY: Any non-clear bag larger than 4.5\" x 6.5\" is not permitted. Parking is included in the ticket price. All purchase transactions will be cashless. Purchases can be made with a debit card or credit card; matching ID required. All dates, acts, & ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of sale.",
-      "start_datetime": "2026-11-27T21:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Bojangles Coliseum",
-        "address": "2700 E Independence Boulevard",
-        "neighborhood": "East Charlotte",
-        "lat": 35.2050931,
-        "lng": -80.7953024
-      },
-      "category": [
-        "sports"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/8d9/818ee4bb-df3e-4d58-8468-c23e293418d9_851601_RETINA_PORTRAIT_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/charlotte-checkers-vs-hershey-bears-charlotte-north-carolina-11-27-2026/event/2D00651392BD826E",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
-    },
-    {
-      "id": "9df4619b6836c334243d930a2d29d46c0925fd52",
-      "title": "Dick Vitale Invitational: West Virginia vs North Carolina",
-      "description": "Dick Vitale Invitational: West Virginia vs North Carolina at Spectrum Center",
-      "start_datetime": "2026-11-28T00:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Spectrum Center",
-        "address": "333 East Trade Street",
-        "neighborhood": "Uptown",
-        "lat": 35.225222,
-        "lng": -80.839921
-      },
-      "category": [
-        "sports"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/e/b57/2b75c638-d73a-4252-9abe-fd58fa7b2b57_TABLET_LANDSCAPE_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/dick-vitale-invitational-west-virginia-vs-charlotte-north-carolina-11-27-2026/event/2D00651A00FAD029",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
-    },
-    {
-      "id": "c9a863673a14fddca61b033e22d7c0accb117212",
-      "title": "UNC Charlotte 49ers Football vs. Navy Midshipmen Football",
-      "description": "UNC Charlotte 49ers Football vs. Navy Midshipmen Football at Jerry Richardson Stadium",
-      "start_datetime": "2026-11-28T17:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Jerry Richardson Stadium",
-        "address": "9201 University City Blvd",
-        "neighborhood": "",
-        "lat": 35.3284,
-        "lng": -80.7603
-      },
-      "category": [
-        "sports",
-        "panthers"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/457/b0cd2101-b2ce-4f73-b3df-8857ed9e4457_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Nb3",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
-    },
-    {
-      "id": "edc2cb4303324468c1e024793fcfcea0706fcf1b",
-      "title": "2026 MLS Playoffs Round 1 Game 2: Charlotte FC v Chicago Fire FC",
-      "description": "2026 MLS Playoffs Round 1 Game 2: Charlotte FC v Chicago Fire FC at Bank of America Stadium",
-      "start_datetime": "2026-11-28T17:30:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Bank of America Stadium",
-        "address": "800 South Mint Street",
-        "neighborhood": "Uptown",
-        "lat": 35.225789,
-        "lng": -80.852829
-      },
-      "category": [
-        "sports",
-        "soccer"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/f6e/308835c9-2787-46e7-b887-3fe19dcc6f6e_1556291_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/2026-mls-playoffs-round-1-game-charlotte-north-carolina-11-28-2026/event/2D006545D6B96BCA",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
-    },
-    {
-      "id": "3e573750b77740306499dc4d38cf62cb36b85b5a",
-      "title": "Charlotte Checkers vs. Hershey Bears",
-      "description": "BAG POLICY: Any non-clear bag larger than 4.5\" x 6.5\" is not permitted. Parking is included in the ticket price. All purchase transactions will be cashless. Purchases can be made with a debit card or credit card; matching ID required. All dates, acts, & ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of sale.",
-      "start_datetime": "2026-11-28T21:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Bojangles Coliseum",
-        "address": "2700 E Independence Boulevard",
-        "neighborhood": "East Charlotte",
-        "lat": 35.2050931,
-        "lng": -80.7953024
-      },
-      "category": [
-        "sports"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/8d9/818ee4bb-df3e-4d58-8468-c23e293418d9_851601_RETINA_PORTRAIT_16_9.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/charlotte-checkers-vs-hershey-bears-charlotte-north-carolina-11-28-2026/event/2D00651392C28287",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
-    },
-    {
-      "id": "d351fbd66cd122d66adad55abf1ed024472c6609",
-      "title": "Charlotte Hornets vs. Brooklyn Nets",
-      "description": "Charlotte Hornets vs. Brooklyn Nets at Spectrum Center",
-      "start_datetime": "2026-11-28T23:00:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Spectrum Center",
-        "address": "333 East Trade Street",
-        "neighborhood": "Uptown",
-        "lat": 35.225222,
-        "lng": -80.839921
-      },
-      "category": [
-        "sports",
-        "hornets"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/f48/2869041d-ebac-48fb-bf4f-54e797fa4f48_RETINA_PORTRAIT_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/charlotte-hornets-vs-brooklyn-nets-charlotte-north-carolina-11-28-2026/event/2D0064F5BE841519",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "sports"
-      ],
-      "_rank_score": 65
+      "_rank_score": 90
     },
     {
       "id": "b16217efb8371acc04d7f157daa0d131f796fae7",
@@ -840,7 +140,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.517Z"
       },
       "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-charlotte-north-carolina-12-01-2026/event/2D0064ABB2D71F8A",
       "confidence": 1,
@@ -848,7 +148,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 80
     },
     {
       "id": "472db33914323dad949f9dc653bb956eff98bbe6",
@@ -877,7 +177,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/dalvin-la-melodia-usa-tour-2026-charlotte-north-carolina-12-05-2026/event/2D00651C86968545",
       "confidence": 1,
@@ -885,7 +185,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "06d48acc1ca96422093d36ec2e8fac7d9820dc60",
@@ -914,7 +214,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFCF",
       "confidence": 1,
@@ -922,7 +222,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "99acf94efbd652a675448836f08d428c20c089e6",
@@ -951,7 +251,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7e_V",
       "confidence": 1,
@@ -959,7 +259,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "c52d4772ce52ce349bc88dd5a89e3b2f69e3845a",
@@ -988,7 +288,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/gad-elbaz-live-in-concert-charlotte-north-carolina-12-06-2026/event/2D006549EC7B69FF",
       "confidence": 1,
@@ -996,7 +296,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "a3949935c6b92b7693b919945501f2016df5567d",
@@ -1025,7 +325,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/shakey-graves-charlotte-north-carolina-12-06-2026/event/2D0064A69F764BB3",
       "confidence": 1,
@@ -1033,7 +333,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "5895a2129e61a06a1df71b5c710b9e0056ff78dc",
@@ -1062,7 +362,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/jordi-charlotte-north-carolina-12-06-2026/event/2D006556CE5859A3",
       "confidence": 1,
@@ -1070,7 +370,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "3ce21121ae493d9a96cec38f92a880408a3c36b4",
@@ -1099,7 +399,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.817Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=D34BAACC-905D-4D8A-A9FF-C77F047EE75C",
       "confidence": 1,
@@ -1107,7 +407,7 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
       "id": "e7228456147a9a08cb465799a1ef3b2a030dac82",
@@ -1136,7 +436,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.817Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70F-s",
       "confidence": 1,
@@ -1144,24 +444,24 @@
         "ticketmaster-api",
         "music"
       ],
-      "_rank_score": 65
+      "_rank_score": 75
     },
     {
-      "id": "7dcba6fdcd7da097fded0d4cd4bdf045fce16c80",
-      "title": "Charlotte Hornets vs. Chicago Bulls(Emirates NBA Cup Group Game)",
-      "description": "Charlotte Hornets vs. Chicago Bulls(Emirates NBA Cup Group Game) at Spectrum Center",
-      "start_datetime": "2026-11-26T00:00:00.000Z",
+      "id": "ca7cca67aaf9aeb8dd15a7b423a6f47ee2aa22dd",
+      "title": "Winyah",
+      "description": "Age Policy: 18+ Valid ID required for entry into venue / Under 18 permitted with parent (Accepted forms of ID: State-Issued ID or Driver's License, Military ID, Passport). // The balcony is restricted to ages 21+.",
+      "start_datetime": "2026-12-11T01:00:00.000Z",
       "end_datetime": null,
       "venue": {
-        "name": "Spectrum Center",
-        "address": "333 East Trade Street",
-        "neighborhood": "Uptown",
-        "lat": 35.225222,
-        "lng": -80.839921
+        "name": "Neighborhood Theatre Main Room",
+        "address": "511 E 36th St",
+        "neighborhood": "",
+        "lat": 35.247447,
+        "lng": -80.803888
       },
       "category": [
-        "sports",
-        "hornets"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1169,35 +469,36 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/a/f48/2869041d-ebac-48fb-bf4f-54e797fa4f48_RETINA_PORTRAIT_3_2.jpg",
+      "image": "https://s1.ticketm.net/dam/a/e5b/d20aca64-44a7-484c-9ba4-775c2c4a1e5b_RETINA_PORTRAIT_3_2.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/charlotte-hornets-vs-chicago-bullsemirates-nba-charlotte-north-carolina-11-25-2026/event/2D0064F5BEBD15FE",
+      "url": "https://www.ticketmaster.com/winyah-charlotte-north-carolina-12-10-2026/event/2D0064F4E3E04717",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "sports"
+        "music"
       ],
-      "_rank_score": 60
+      "_rank_score": 75
     },
     {
-      "id": "531576007399b9f3661d44139ac405bc59d9b289",
-      "title": "Diva Royale Drag Queen Show (18+ Event)",
-      "description": "Diva Royale Drag Queen Show (18+ Event) at The Scorpio",
-      "start_datetime": "2026-11-28T00:00:00.000Z",
+      "id": "1bf351c03401a7228588d28e30037f6718517fa6",
+      "title": "Creed Fisher - Ages 18+",
+      "description": "Creed Fisher - Ages 18+ at Amos Southend",
+      "start_datetime": "2026-12-11T01:00:00.000Z",
       "end_datetime": null,
       "venue": {
-        "name": "The Scorpio",
-        "address": "225 Fairwood Ave",
+        "name": "Amos Southend",
+        "address": "1423 South Tryon St",
         "neighborhood": "",
         "lat": 35.208302,
         "lng": -80.857803
       },
       "category": [
-        "special"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1205,36 +506,36 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_TABLET_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/d5b/fb3bf74e-301a-4bad-a27b-1e1985f32d5b_SOURCE",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P419",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7e7U",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "undefined"
+        "music"
       ],
-      "_rank_score": 55
+      "_rank_score": 75
     },
     {
-      "id": "a5168697cc9b09ccd73f803bfa04385d81e4e508",
-      "title": "UNC Charlotte 49ers Mens Basketball vs. Western Carolina Catamounts Mens Basketball",
-      "description": "UNC Charlotte 49ers Mens Basketball vs. Western Carolina Catamounts Mens Basketball at Halton Arena",
-      "start_datetime": "2026-11-29T20:00:00.000Z",
+      "id": "522595223604556a963c2c923eb601a7c31db010",
+      "title": "FRIENDSHIP + CHARLOTTE CORNFIELD",
+      "description": "Age Policy: 18+ Valid ID required for entry into venue / Under 18 permitted with parent (Accepted forms of ID: State Issued ID or Driver's License, Military ID, Passport.)",
+      "start_datetime": "2026-12-12T01:00:00.000Z",
       "end_datetime": null,
       "venue": {
-        "name": "Halton Arena",
-        "address": "9201 University City Blvd.",
+        "name": "Neighborhood Theatre Tap Room",
+        "address": "511 E 36th St, Charlotte",
         "neighborhood": "",
-        "lat": 35.3284,
-        "lng": -80.7603
+        "lat": 35.24749614,
+        "lng": -80.80389971
       },
       "category": [
-        "sports",
-        "hornets"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1242,25 +543,62 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_TABLET_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/e/833/ffc504b9-2ce9-4942-b11e-51b9e321d833_SOURCE",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoOE",
+      "url": "https://www.ticketmaster.com/friendship-charlotte-cornfield-charlotte-north-carolina-12-11-2026/event/2D0064EAABE955F7",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "sports"
+        "music"
       ],
-      "_rank_score": 55
+      "_rank_score": 75
     },
     {
-      "id": "5eef6d9ec71d2916e0a1597eb8fb7949645c55bc",
-      "title": "Charlotte Hornets vs. Washington Wizards",
-      "description": "Charlotte Hornets vs. Washington Wizards at Spectrum Center",
-      "start_datetime": "2026-12-01T00:00:00.000Z",
+      "id": "b9ec57f4b4f82e5ed7ce0d7b501f0dd7ff3b6775",
+      "title": "U+Me+RNB - 21+",
+      "description": "The Underground Is A General Admission Standing Room Only Venue Unless Otherwise Noted. Ages 21+ Welcome Doors: 10:00pm Show: 10:00pm Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
+      "start_datetime": "2026-12-12T03:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Underground",
+        "address": "820 Hamilton St",
+        "neighborhood": "",
+        "lat": 35.240299,
+        "lng": -80.845314
+      },
+      "category": [
+        "concert",
+        "nightlife"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/umernb-21-charlotte-north-carolina-12-11-2026/event/2D006565DDAC2258",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "music"
+      ],
+      "_rank_score": 75
+    },
+    {
+      "id": "c869599bf3e26144f49d05c050d1d964ba88fe13",
+      "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "description": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve at Spectrum Center",
+      "start_datetime": "2026-12-12T20:00:00.000Z",
       "end_datetime": null,
       "venue": {
         "name": "Spectrum Center",
@@ -1270,8 +608,8 @@
         "lng": -80.839921
       },
       "category": [
-        "sports",
-        "hornets"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1279,19 +617,91 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/a/f48/2869041d-ebac-48fb-bf4f-54e797fa4f48_RETINA_PORTRAIT_3_2.jpg",
+      "image": "https://s1.ticketm.net/dam/a/e8b/b5409ed1-4af0-44a7-bccd-83fef3b0ae8b_RETINA_PORTRAIT_16_9.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/charlotte-hornets-vs-washington-wizards-charlotte-north-carolina-11-30-2026/event/2D0064F5BEC21607",
+      "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlotte-north-carolina-12-12-2026/event/2D006511DF4864ED",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "sports"
+        "music"
       ],
-      "_rank_score": 55
+      "_rank_score": 75
+    },
+    {
+      "id": "987113da7fe1064e539280a8defc4e29950799bf",
+      "title": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
+      "description": "Leanne Morgan: THE TIME OF OUR LIVES TOUR at Spectrum Center",
+      "start_datetime": "2026-12-04T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Spectrum Center",
+        "address": "333 East Trade Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225222,
+        "lng": -80.839921
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/da9/e244b269-a579-4c18-9104-2f8f21c13da9_RETINA_PORTRAIT_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/leanne-morgan-the-time-of-our-charlotte-north-carolina-12-03-2026/event/2D006473CFB5A482",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 65
+    },
+    {
+      "id": "abee3e453c08ab17658604a9099fabdf66fdf48c",
+      "title": "Clint Coley",
+      "description": "Clint Coley at Comedy Club at Duckworth's",
+      "start_datetime": "2026-12-04T00:30:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Comedy Club at Duckworth's",
+        "address": "330 N Tryon St",
+        "neighborhood": "",
+        "lat": 35.228001,
+        "lng": -80.844597
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/84d/6f42b922-5aa3-4667-bee0-ae827060884d_1659781_TABLET_LANDSCAPE_3_2.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PpO7",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 65
     },
     {
       "id": "a0e2b24e98438c0b99fda5bf2851923cf842a61c",
@@ -1319,7 +729,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/charlotte-checkers-vs-colorado-eagles-charlotte-north-carolina-12-04-2026/event/2D00651392C782A0",
       "confidence": 1,
@@ -1327,7 +737,7 @@
         "ticketmaster-api",
         "sports"
       ],
-      "_rank_score": 55
+      "_rank_score": 65
     },
     {
       "id": "db107278f01aab32b9e6b0344a92df990f8da836",
@@ -1356,7 +766,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/acc-football-championship-game-wake-forest-charlotte-north-carolina-12-05-2026/event/2D00655592A893E0",
       "confidence": 1,
@@ -1364,13 +774,13 @@
         "ticketmaster-api",
         "sports"
       ],
-      "_rank_score": 55
+      "_rank_score": 65
     },
     {
-      "id": "76eb6525cff34ae3836af4d420707dbb85141ed6",
-      "title": "Derek Hough Dance For The Holidays",
+      "id": "90b36ae61fc0189598ccb19afd246779c04520b0",
+      "title": "Jason Bonham's Led Zeppelin Evening",
       "description": "Doors 7pm. Show 8pm.",
-      "start_datetime": "2026-11-30T01:00:00.000Z",
+      "start_datetime": "2026-12-10T01:00:00.000Z",
       "end_datetime": null,
       "venue": {
         "name": "Ovens Auditorium",
@@ -1380,7 +790,8 @@
         "lng": -80.7953024
       },
       "category": [
-        "entertainment"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1388,25 +799,25 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/a/ebe/eeecd753-f647-4379-853f-cc21bdee9ebe_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/2dd/442cd707-df65-4781-9aa8-eec39540d2dd_1619761_RETINA_PORTRAIT_3_2.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/derek-hough-dance-for-the-holidays-charlotte-north-carolina-11-29-2026/event/2D0064F1A0DE6805",
+      "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-charlotte-north-carolina-12-09-2026/event/2D00652AF5639F83",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "arts & theatre"
+        "music"
       ],
-      "_rank_score": 50
+      "_rank_score": 65
     },
     {
-      "id": "987113da7fe1064e539280a8defc4e29950799bf",
-      "title": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
-      "description": "Leanne Morgan: THE TIME OF OUR LIVES TOUR at Spectrum Center",
-      "start_datetime": "2026-12-04T00:00:00.000Z",
+      "id": "c08dd9066f736910f24af543db5fc679ed7a20de",
+      "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+      "description": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve at Spectrum Center",
+      "start_datetime": "2026-12-13T00:30:00.000Z",
       "end_datetime": null,
       "venue": {
         "name": "Spectrum Center",
@@ -1416,7 +827,8 @@
         "lng": -80.839921
       },
       "category": [
-        "entertainment"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1424,61 +836,25 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/a/da9/e244b269-a579-4c18-9104-2f8f21c13da9_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/e8b/b5409ed1-4af0-44a7-bccd-83fef3b0ae8b_RETINA_PORTRAIT_16_9.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/leanne-morgan-the-time-of-our-charlotte-north-carolina-12-03-2026/event/2D006473CFB5A482",
+      "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlotte-north-carolina-12-12-2026/event/2D006511DF4E650A",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "arts & theatre"
+        "music"
       ],
-      "_rank_score": 50
+      "_rank_score": 65
     },
     {
-      "id": "abee3e453c08ab17658604a9099fabdf66fdf48c",
-      "title": "Clint Coley",
-      "description": "Clint Coley at Comedy Club at Duckworth's",
-      "start_datetime": "2026-12-04T00:30:00.000Z",
-      "end_datetime": null,
-      "venue": {
-        "name": "Comedy Club at Duckworth's",
-        "address": "330 N Tryon St",
-        "neighborhood": "",
-        "lat": 35.228001,
-        "lng": -80.844597
-      },
-      "category": [
-        "entertainment"
-      ],
-      "price": {
-        "min": null,
-        "max": null,
-        "currency": "USD",
-        "notes": "See website"
-      },
-      "image": "https://s1.ticketm.net/dam/a/84d/6f42b922-5aa3-4667-bee0-ae827060884d_1659781_TABLET_LANDSCAPE_3_2.jpg",
-      "source": {
-        "name": "Ticketmaster API",
-        "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
-      },
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PpO7",
-      "confidence": 1,
-      "tags": [
-        "ticketmaster-api",
-        "arts & theatre"
-      ],
-      "_rank_score": 50
-    },
-    {
-      "id": "e2d0ab0839796b56d075a91e3cadce1fc9673839",
-      "title": "Yule Y'all! 10: A Decade of Decking Your Halls (18+)",
-      "description": "Age Policy: 18+; valid ID required for entry into venue (Accepted forms of ID: state-issued ID or Driver's License, Military ID, Passport). // The balcony is restricted to ages 21+. Robyn & Charlotte's Yule Y'all! 10: A Decade of Decking Your Halls Celebrating its TENTH year, \"Yule, Y'all!\" is an all-original, holiday drag variety show written and performed by Robyn O'Ladies and Charlotte Douglas. Longtime fans will tell you it's not your typical drag show and is unlike anything you've seen in the Queen City. \"Yule, Y'all!\" serves up a festive blend of stand-up comedy, original songs, parodies, live singing, and Christmas classics?all infused with their unique southern wit and charm. Robyn and Charlotte hope you'll join for a cup (or three) of cheer and see why \"Yule, Y'all!\" is one of Charlotte's most beloved holiday traditions.",
-      "start_datetime": "2026-12-05T01:00:00.000Z",
+      "id": "0b4a819c89aa6b1703d4698a1112691a63df3a6d",
+      "title": "DILLON FENCE: Celebrating Outside In",
+      "description": "Age Policy: 18+ Valid ID required for entry into venue / Under 18 permitted with parent (Accepted forms of ID: State-Issued ID or Driver's License, Military ID, Passport). // The balcony is restricted to ages 21+.",
+      "start_datetime": "2026-12-13T01:00:00.000Z",
       "end_datetime": null,
       "venue": {
         "name": "Neighborhood Theatre Main Room",
@@ -1488,7 +864,8 @@
         "lng": -80.803888
       },
       "category": [
-        "entertainment"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1496,35 +873,36 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/e/a92/378e202a-a337-4035-841a-ccd7d31dca92_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/e/4f7/4524b894-2951-44e9-bfec-a614fc3b54f7_TABLET_LANDSCAPE_3_2.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
-      "url": "https://www.ticketmaster.com/yule-yall-10-a-decade-of-charlotte-north-carolina-12-04-2026/event/2D00654DF2A6F4C3",
+      "url": "https://www.ticketmaster.com/dillon-fence-celebrating-outside-in-charlotte-north-carolina-12-12-2026/event/2D0064EFAC8821EA",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "arts & theatre"
+        "music"
       ],
-      "_rank_score": 50
+      "_rank_score": 65
     },
     {
-      "id": "2266ad71a43463cb7f4b076c20180a195d6311b6",
-      "title": "Diva Royale Drag Queen Show (18+ Event)",
-      "description": "Diva Royale Drag Queen Show (18+ Event) at The Scorpio",
-      "start_datetime": "2026-11-29T00:00:00.000Z",
+      "id": "7cee82d248ccb90e825c9cd416e7a6a1491a39fa",
+      "title": "Chris Mitchell: Begging for Sax",
+      "description": "18+ ONLY Doors: 6:00PM Show: 7:00pm Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
+      "start_datetime": "2026-12-14T00:00:00.000Z",
       "end_datetime": null,
       "venue": {
-        "name": "The Scorpio",
-        "address": "225 Fairwood Ave",
+        "name": "The Fillmore Charlotte",
+        "address": "820 Hamilton Street",
         "neighborhood": "",
-        "lat": 35.208302,
-        "lng": -80.857803
+        "lat": 35.239095,
+        "lng": -80.845519
       },
       "category": [
-        "special"
+        "concert",
+        "nightlife"
       ],
       "price": {
         "min": null,
@@ -1532,19 +910,19 @@
         "currency": "USD",
         "notes": "See website"
       },
-      "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_TABLET_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/f64/4abdee98-f353-414d-a6e3-4151c050bf64_RETINA_LANDSCAPE_16_9.jpg",
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.519Z"
       },
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P413",
+      "url": "https://www.ticketmaster.com/chris-mitchell-begging-for-sax-charlotte-north-carolina-12-13-2026/event/2D0064D89719866E",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
-        "undefined"
+        "music"
       ],
-      "_rank_score": 45
+      "_rank_score": 65
     },
     {
       "id": "ebce77bebf614b207851ad8b70a098c827b36563",
@@ -1573,7 +951,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UZU",
       "confidence": 1,
@@ -1581,7 +959,80 @@
         "ticketmaster-api",
         "sports"
       ],
-      "_rank_score": 45
+      "_rank_score": 60
+    },
+    {
+      "id": "e2d0ab0839796b56d075a91e3cadce1fc9673839",
+      "title": "Yule Y'all! 10: A Decade of Decking Your Halls (18+)",
+      "description": "Age Policy: 18+; valid ID required for entry into venue (Accepted forms of ID: state-issued ID or Driver's License, Military ID, Passport). // The balcony is restricted to ages 21+. Robyn & Charlotte's Yule Y'all! 10: A Decade of Decking Your Halls Celebrating its TENTH year, \"Yule, Y'all!\" is an all-original, holiday drag variety show written and performed by Robyn O'Ladies and Charlotte Douglas. Longtime fans will tell you it's not your typical drag show and is unlike anything you've seen in the Queen City. \"Yule, Y'all!\" serves up a festive blend of stand-up comedy, original songs, parodies, live singing, and Christmas classics?all infused with their unique southern wit and charm. Robyn and Charlotte hope you'll join for a cup (or three) of cheer and see why \"Yule, Y'all!\" is one of Charlotte's most beloved holiday traditions.",
+      "start_datetime": "2026-12-05T01:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Neighborhood Theatre Main Room",
+        "address": "511 E 36th St",
+        "neighborhood": "",
+        "lat": 35.247447,
+        "lng": -80.803888
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/a92/378e202a-a337-4035-841a-ccd7d31dca92_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/yule-yall-10-a-decade-of-charlotte-north-carolina-12-04-2026/event/2D00654DF2A6F4C3",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 60
+    },
+    {
+      "id": "3fc1c03b7cf36bfb2b3b559ca8f43cb5a4175775",
+      "title": "2026 MLS Playoffs Conference Semifinal: Charlotte FC v FC Cincinnati",
+      "description": "2026 MLS Playoffs Conference Semifinal: Charlotte FC v FC Cincinnati at Bank of America Stadium",
+      "start_datetime": "2026-12-06T17:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bank of America Stadium",
+        "address": "800 South Mint Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225789,
+        "lng": -80.852829
+      },
+      "category": [
+        "sports",
+        "soccer"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/f6e/308835c9-2787-46e7-b887-3fe19dcc6f6e_1556291_TABLET_LANDSCAPE_3_2.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/2026-mls-playoffs-conference-semifinal-charlotte-charlotte-north-carolina-12-06-2026/event/2D006545DB7E7823",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 55
     },
     {
       "id": "1e03e539848843d325d50d27497587295e131f64",
@@ -1610,7 +1061,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UZM",
       "confidence": 1,
@@ -1618,7 +1069,80 @@
         "ticketmaster-api",
         "sports"
       ],
-      "_rank_score": 45
+      "_rank_score": 55
+    },
+    {
+      "id": "8b81220b09e49113614660bb3becb75adb1f8ee3",
+      "title": "Charlotte Hornets vs. New York Knicks",
+      "description": "Charlotte Hornets vs. New York Knicks at Spectrum Center",
+      "start_datetime": "2026-12-11T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Spectrum Center",
+        "address": "333 East Trade Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225222,
+        "lng": -80.839921
+      },
+      "category": [
+        "sports",
+        "hornets"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/f48/2869041d-ebac-48fb-bf4f-54e797fa4f48_RETINA_PORTRAIT_3_2.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/charlotte-hornets-vs-new-york-knicks-charlotte-north-carolina-12-10-2026/event/2D0064F5BEC6161A",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 55
+    },
+    {
+      "id": "5911217848dfc435a9eca1a425bffc17a442602e",
+      "title": "Charlotte Invitational",
+      "description": "Charlotte Invitational at Spectrum Center",
+      "start_datetime": "2026-12-12T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Spectrum Center",
+        "address": "333 East Trade Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225222,
+        "lng": -80.839921
+      },
+      "category": [
+        "sports"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/2dc/4063fde6-5a23-468a-859c-b5fd948912dc_RETINA_PORTRAIT_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/charlotte-invitational-charlotte-north-carolina-12-11-2026/event/2D00653DD7645502",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 55
     },
     {
       "id": "d50f4016973fba13b289d916041a854b832c9ef0",
@@ -1646,7 +1170,7 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/yule-yall-10-a-decade-of-charlotte-north-carolina-12-05-2026/event/2D00654DF36FF6F8",
       "confidence": 1,
@@ -1654,7 +1178,43 @@
         "ticketmaster-api",
         "arts & theatre"
       ],
-      "_rank_score": 40
+      "_rank_score": 50
+    },
+    {
+      "id": "0fadbe7ddd952833917c5e3090d0da94e1e26448",
+      "title": "The Arrival",
+      "description": "Doors 6pm. Show 7pm. Warning: The show includes flashing lights, strobe lights, fog/haze, and loud music.",
+      "start_datetime": "2026-12-11T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bojangles Coliseum",
+        "address": "2700 E Independence Boulevard",
+        "neighborhood": "East Charlotte",
+        "lat": 35.2050931,
+        "lng": -80.7953024
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/e53/55754202-f116-4f04-baee-479ebf122e53_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/the-arrival-charlotte-north-carolina-12-10-2026/event/2D00653885176231",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 50
     },
     {
       "id": "1c4cee1e8c299435378a5c4e9146efd54b6b90a7",
@@ -1682,13 +1242,486 @@
       "source": {
         "name": "Ticketmaster API",
         "url": "https://app.ticketmaster.com/discovery/v2/events",
-        "scraped_at": "2026-11-24T02:03:28.816Z"
+        "scraped_at": "2026-12-01T05:36:56.518Z"
       },
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P4G7",
       "confidence": 1,
       "tags": [
         "ticketmaster-api",
         "undefined"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "84b38b85aefcaa708d52806230a2db2a5c376af1",
+      "title": "Charlotte Checkers vs. Wilkes Barre Scranton Penguins",
+      "description": "BAG POLICY: Any non-clear bag larger than 4.5\" x 6.5\" is not permitted. Parking is included in the ticket price. All purchase transactions will be cashless. Purchases can be made with a debit card or credit card; matching ID required. All dates, acts, & ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of sale.",
+      "start_datetime": "2026-12-08T15:30:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bojangles Coliseum",
+        "address": "2700 E Independence Boulevard",
+        "neighborhood": "East Charlotte",
+        "lat": 35.2050931,
+        "lng": -80.7953024
+      },
+      "category": [
+        "sports"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/8d9/818ee4bb-df3e-4d58-8468-c23e293418d9_851601_RETINA_PORTRAIT_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/charlotte-checkers-vs-wilkes-barre-scranton-charlotte-north-carolina-12-08-2026/event/2D00651392D182DA",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "05ebff0581275fe4542940c6cb2c0c447c33a7f8",
+      "title": "Charlotte Checkers vs. Wilkes Barre Scranton Penguins",
+      "description": "BAG POLICY: Any non-clear bag larger than 4.5\" x 6.5\" is not permitted. Parking is included in the ticket price. All purchase transactions will be cashless. Purchases can be made with a debit card or credit card; matching ID required. All dates, acts, & ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of sale.",
+      "start_datetime": "2026-12-10T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bojangles Coliseum",
+        "address": "2700 E Independence Boulevard",
+        "neighborhood": "East Charlotte",
+        "lat": 35.2050931,
+        "lng": -80.7953024
+      },
+      "category": [
+        "sports"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/8d9/818ee4bb-df3e-4d58-8468-c23e293418d9_851601_RETINA_PORTRAIT_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/charlotte-checkers-vs-wilkes-barre-scranton-charlotte-north-carolina-12-09-2026/event/2D00651392D582FF",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "15d7ef3b74da960addc92b146d12d350e308910f",
+      "title": "Diva Royale Drag Queen Show (18+ Event)",
+      "description": "Diva Royale Drag Queen Show (18+ Event) at The Scorpio",
+      "start_datetime": "2026-12-12T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Scorpio",
+        "address": "225 Fairwood Ave",
+        "neighborhood": "",
+        "lat": 35.208302,
+        "lng": -80.857803
+      },
+      "category": [
+        "special"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P4GZ",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "undefined"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "64f1032d910f56ad437d2bdbd64a65f9082e71d0",
+      "title": "Carolina Panthers v New Orleans Saints",
+      "description": "Bank of America Stadium was designed for fans of all ages. Please note that every child over the age of 12 months is required to have a game ticket to enter the stadium. Any child under the age of 12 months admitted without a ticket must share a seat with an accompanying adult. Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season, please visit: https://www.nfl.com/ways-to-watch/flexible-scheduling-procedures",
+      "start_datetime": "2026-12-13T18:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bank of America Stadium",
+        "address": "800 South Mint Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225789,
+        "lng": -80.852829
+      },
+      "category": [
+        "sports",
+        "panthers"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/7f1/b65ff1d7-7396-4149-b11e-fac58dc287f1_RETINA_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/carolina-panthers-v-new-orleans-saints-charlotte-north-carolina-12-13-2026/event/2D00646B9C82B6E1",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "db8f2f7d1e26342b0b92c6fd854cb73129317f0c",
+      "title": "UNC Charlotte 49ers Mens Basketball vs. Johnson C.Smith University Golden Bulls Basketball",
+      "description": "UNC Charlotte 49ers Mens Basketball vs. Johnson C.Smith University Golden Bulls Basketball at Halton Arena",
+      "start_datetime": "2026-12-13T20:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Halton Arena",
+        "address": "9201 University City Blvd.",
+        "neighborhood": "",
+        "lat": 35.3284,
+        "lng": -80.7603
+      },
+      "category": [
+        "sports",
+        "hornets"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.519Z"
+      },
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoOI",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "91ea1a45c309950d05be4d38f6944f662f9d364a",
+      "title": "Charlotte Hornets vs. Toronto Raptors",
+      "description": "Charlotte Hornets vs. Toronto Raptors at Spectrum Center",
+      "start_datetime": "2026-12-15T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Spectrum Center",
+        "address": "333 East Trade Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225222,
+        "lng": -80.839921
+      },
+      "category": [
+        "sports",
+        "hornets"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/f48/2869041d-ebac-48fb-bf4f-54e797fa4f48_RETINA_PORTRAIT_3_2.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.519Z"
+      },
+      "url": "https://www.ticketmaster.com/charlotte-hornets-vs-toronto-raptors-charlotte-north-carolina-12-14-2026/event/2D0064F5BED0167E",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "044a3959de257567aa98f64ffd13d3a0cd722ace",
+      "title": "UNC Charlotte 49ers Mens Basketball vs. Iona College Gaels Mens Basketball",
+      "description": "UNC Charlotte 49ers Mens Basketball vs. Iona College Gaels Mens Basketball at Halton Arena",
+      "start_datetime": "2026-12-15T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Halton Arena",
+        "address": "9201 University City Blvd.",
+        "neighborhood": "",
+        "lat": 35.3284,
+        "lng": -80.7603
+      },
+      "category": [
+        "sports",
+        "hornets"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.519Z"
+      },
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3jP",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "sports"
+      ],
+      "_rank_score": 45
+    },
+    {
+      "id": "545e07604f1c667e85b95bbb85f20db57268cadc",
+      "title": "Rob Has A Podcast Live",
+      "description": "All Ages Welcome Doors: 7:00PM Show: 7:50PM Ticket prices will increase the day of the show. All dates, acts, and ticket prices subject to change without notice. All tickets are subject to applicable service fees via all points of purchase.",
+      "start_datetime": "2026-12-10T00:50:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Fillmore Charlotte",
+        "address": "820 Hamilton Street",
+        "neighborhood": "",
+        "lat": 35.239095,
+        "lng": -80.845519
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/264/8a792cec-9faa-4136-805f-51e61a2cf264_TABLET_LANDSCAPE_3_2.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/rob-has-a-podcast-live-charlotte-north-carolina-12-09-2026/event/2D0065329B7DD679",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 40
+    },
+    {
+      "id": "85756512df661e4c3e2f2ee8c740d77dbb67881b",
+      "title": "Rene Vaca & That Mexican OT",
+      "description": "Doors 6pm. Show 7pm.",
+      "start_datetime": "2026-12-13T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Ovens Auditorium",
+        "address": "2900 E Independence Boulevard",
+        "neighborhood": "East Charlotte",
+        "lat": 35.2050931,
+        "lng": -80.7953024
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/a/2cd/62219706-ddc2-40af-bdc6-6ccf591382cd_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/rene-vaca-that-mexican-ot-charlotte-north-carolina-12-12-2026/event/2D00652BC3F877A5",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 40
+    },
+    {
+      "id": "63aa9fdf4dddbc68ceddc33bd5443c2493597729",
+      "title": "Gianmarco Soresi: The Misery Loves Tour",
+      "description": "Gianmarco Soresi is a New York-based stand-up comedian, actor, and creator known for his sharp societal observation and spry, energetic stage presence. Gianmarco effortlessly commands a room with his animated style, blending upbeat candor with dark comedic beats, which has garnered him critical acclaim from The NY Times, Vulture, Deadline, NPR, The Atlantic and a fanbase of millions across social media. He is a global touring act performing to sold out audiences across the world. He has performed stand-up on The Tonight Show, The Late Late Show with James Corden, Comedy Central, Don't Tell, The Real Housewives of New York, and was selected as a JFL New Face in 2022. He was also featured on Netflix's recent multi-comic stand-up series \"Verified Stand-Up\" which released on the platform in November 2023. Gianmarco has also acted in Billy Crystal's Here Today, Netflix's Bonding, Hustlers, The Last OG, and is the host of the popular podcast \"The Downside with Gianmarco Soresi.\"",
+      "start_datetime": "2026-12-13T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Carolina",
+        "address": "230 N Tryon",
+        "neighborhood": "",
+        "lat": 35.22852197,
+        "lng": -80.84064436
+      },
+      "category": [
+        "entertainment"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/47f/ae3ff219-1f2c-4376-832b-a146a661f47f_SOURCE",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z",
+        "merged_from": "Ticketmaster API"
+      },
+      "url": "https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-charlotte-north-carolina-12-12-2026/event/2D006472B452199A",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "arts & theatre"
+      ],
+      "_rank_score": 40
+    },
+    {
+      "id": "674b091eb6442bc7c6bd6e9ee96258ced3d08ad5",
+      "title": "Capochino - Ages 21+",
+      "description": "Capochino - Ages 21+ at The Rabbit Hole",
+      "start_datetime": "2026-12-13T03:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Rabbit Hole",
+        "address": "1801 Commonwealth Ave",
+        "neighborhood": "",
+        "lat": 35.219002,
+        "lng": -80.787598
+      },
+      "category": [
+        "special"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_TABLET_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY0d",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "undefined"
+      ],
+      "_rank_score": 35
+    },
+    {
+      "id": "ffec1a25b510c8e19ace71f7ab61baa8b6babdb9",
+      "title": "Registix Reserve Access (Not A Game Ticket) - Saints at Panthers",
+      "description": "THIS IS NOT A GAME TICKET. A separate game ticket is required to enter the stadium before entering The Registix Reserve. Enjoy an all-inclusive bar with craft cocktails, beer, and wine, plus numerous culinary options, including premium entrees, snacks, and desserts. Get as close to the action as possible from field-side access. Watch players warm up steps away in pregame and feel the pulse of all the action throughout the game. The Registix Reserve can be accessed from when stadium gates open until 60 minutes after the game's conclusion.",
+      "start_datetime": "2026-12-13T18:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "Bank of America Stadium",
+        "address": "800 South Mint Street",
+        "neighborhood": "Uptown",
+        "lat": 35.225789,
+        "lng": -80.852829
+      },
+      "category": [
+        "special"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/828/25bfcae9-12ad-437d-99db-4bf049eec828_RETINA_LANDSCAPE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.518Z"
+      },
+      "url": "https://www.ticketmaster.com/registix-reserve-access-not-a-game-charlotte-north-carolina-12-13-2026/event/2D006488E206E382",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "miscellaneous"
+      ],
+      "_rank_score": 35
+    },
+    {
+      "id": "6e74fcfa11e5ed6dc645f7dbc1961cbdeda1be55",
+      "title": "Its a Wonderful Life (1946 Film) - 80th Anniversary",
+      "description": "Frank Capra's classic stars Oscar nominee James Stewart as George Bailey, a decent small-town banker who learns what life would have been like if he'd never been born after he unwittingly becomes involved in a mistaken case of bank fraud, which threatens his spirit and tests his will to live until a wise angel compels him to see how his presence has made an incredible impact on the people of Bedford Falls. Note: this is a screening of the listed film.",
+      "start_datetime": "2026-12-14T00:00:00.000Z",
+      "end_datetime": null,
+      "venue": {
+        "name": "The Carolina",
+        "address": "230 N Tryon",
+        "neighborhood": "",
+        "lat": 35.22852197,
+        "lng": -80.84064436
+      },
+      "category": [
+        "special"
+      ],
+      "price": {
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "notes": "See website"
+      },
+      "image": "https://s1.ticketm.net/dam/e/1e0/45c8cb68-414d-4ab0-ad67-4c88e2fa21e0_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "source": {
+        "name": "Ticketmaster API",
+        "url": "https://app.ticketmaster.com/discovery/v2/events",
+        "scraped_at": "2026-12-01T05:36:56.519Z"
+      },
+      "url": "https://www.ticketmaster.com/its-a-wonderful-life-1946-film-charlotte-north-carolina-12-13-2026/event/2D0065579D2AD9CF",
+      "confidence": 1,
+      "tags": [
+        "ticketmaster-api",
+        "film"
       ],
       "_rank_score": 35
     },
@@ -1714,13 +1747,13 @@
         "currency": "USD",
         "notes": ""
       },
-      "image": "https://crva.imgix.net/poster-images/7_15_26_SlooMoo_63033_2026-07-23-160641_zoib.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1784822804&w=450",
+      "image": "https://crva.imgix.net/poster-images/beat-the-bomb.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1748359610&w=450",
       "source": {
         "name": "Visit Charlotte",
         "url": "https://www.charlottesgotalot.com/events",
-        "scraped_at": "2026-11-24T02:03:28.817Z"
+        "scraped_at": "2026-12-01T05:36:56.519Z"
       },
-      "url": "https://www.charlottesgotalot.com/things-to-do?token=ror2Xj_iGNXFqpldboqYrE4Kfai_nChb",
+      "url": "https://www.charlottesgotalot.com/things-to-do",
       "confidence": 0.4,
       "tags": [],
       "_rank_score": -3
@@ -1747,13 +1780,13 @@
         "currency": "USD",
         "notes": ""
       },
-      "image": "https://crva.imgix.net/poster-images/84402738_2191661421141811_7237468576108511232_o.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1587410656&w=450",
+      "image": "https://crva.imgix.net/poster-images/King-of-Fire-002.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1788981452&w=450",
       "source": {
         "name": "Visit Charlotte",
         "url": "https://www.charlottesgotalot.com/events",
-        "scraped_at": "2026-11-24T02:03:28.817Z"
+        "scraped_at": "2026-12-01T05:36:56.519Z"
       },
-      "url": "https://www.charlottesgotalot.com/eat-drink?token=ror2Xj_iGNXFqpldboqYrE4Kfai_nChb",
+      "url": "https://www.charlottesgotalot.com/eat-drink",
       "confidence": 0.4,
       "tags": [],
       "_rank_score": -3
@@ -1780,13 +1813,13 @@
         "currency": "USD",
         "notes": ""
       },
-      "image": "https://crva.imgix.net/poster-images/Room501-4-web.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1715873864&w=450",
+      "image": "https://crva.imgix.net/poster-images/JW-Marriott.jpg?auto=compress%2Cformat&fit=crop&fm=webp&h=340&ixlib=php-3.1.0&q=80&v=1773248186&w=450",
       "source": {
         "name": "Visit Charlotte",
         "url": "https://www.charlottesgotalot.com/events",
-        "scraped_at": "2026-11-24T02:03:28.817Z"
+        "scraped_at": "2026-12-01T05:36:56.519Z"
       },
-      "url": "https://www.charlottesgotalot.com/places-to-stay?token=ror2Xj_iGNXFqpldboqYrE4Kfai_nChb",
+      "url": "https://www.charlottesgotalot.com/places-to-stay",
       "confidence": 0.4,
       "tags": [],
       "_rank_score": -3
